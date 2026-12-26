@@ -1,6 +1,7 @@
 # Azerbaijani translation for gtk-mac-integration.
 # Copyright (C) 2026 gtk-mac-integration's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gtk-mac-integration package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
@@ -8,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gtk-mac-integration master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtk-mac-integration/issues/\n"
 "POT-Creation-Date: 2025-01-09 18:44+0000\n"
-"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
 "Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
